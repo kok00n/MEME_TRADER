@@ -1,0 +1,93 @@
+# --- secrets / wallets (KRYTYCZNE - nigdy nie commituj) ---
+.env
+.env.*
+*.env
+secrets/
+private/
+wallet.json
+wallet-*.json
+*.keypair.json
+keypair*.json
+id.json
+solana-keypair.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.mnemonic
+*seed*.txt
+api-keys.*
+credentials.*
+
+# --- Node / TypeScript ---
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn-integrity
+.parcel-cache
+coverage/
+.nyc_output
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# --- Rust ---
+target/
+Cargo.lock
+**/*.rs.bk
+
+# --- Data / artifacts ---
+data/raw/
+data/cache/
+data/private/
+*.parquet
+*.feather
+*.h5
+*.duckdb
+*.sqlite
+*.db
+*.csv.gz
+backtest_results/
+logs/
+*.log.gz
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code lokalne (NIE udostępniaj - allowlist osobiste) ---
+.claude/settings.local.json
+.claude/*.local.*
+
+# --- Tymczasowe ---
+*.tmp
+*.bak
+*.old
+tmp/
+scratch/
